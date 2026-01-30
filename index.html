@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Searching Post office</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- before click  -->
+    <div class="container" id="container">
+      <div class="post-office" id="before">
+        <h1 class="heading">Post Office Application</h1>
+        <p class="desc">
+          This Application Allows you to extract information about the nearest
+          Post Offices, based on your location.
+        </p>
+
+        <img src="./undraw_messenger_re_8bky 1.svg" alt="img" />
+      </div>
+
+      <div class="ip-address" id="before-ip">
+        <div class="button-info">
+          <h1>Your Current IP Address is : <span class="ip" id="ip"></span></h1>
+          <button class="btn">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- after click  -->
+    <div class="wrapper" id="wrapper">
+      <div class="user-info" id="user-info-container"></div>
+
+      <div class="map-info" id="map-info"></div>
+
+      <div class="post-card">
+        <div class="posts-office" id="post-office-detail"></div>
+        <div class="cards" id="post-office-card">
+          <h1>Post Offices Near You</h1>
+          <input
+            type="text"
+            id="search-bar"
+            placeholder="Search by name..."
+            onkeyup="searchPostOffice()"
+          />
+          <div class="post" id="post-cards-list"></div>
+        </div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
